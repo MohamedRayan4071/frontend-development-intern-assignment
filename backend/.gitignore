@@ -1,0 +1,50 @@
+# ----------------------------------------
+# Python / FastAPI .gitignore
+# ----------------------------------------
+
+# 1️⃣  Environment & secrets
+.env
+*.env
+# (Never push your MongoDB passwords or secret keys)
+
+# 2️⃣  Virtual environment folders
+venv/
+.env/
+ENV/
+.venv/
+
+# 3️⃣  Bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 4️⃣  IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 5️⃣  OS generated files
+.DS_Store
+Thumbs.db
+
+# 6️⃣  Build / dist / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 7️⃣  Logs
+*.log
+
+# 8️⃣  Uvicorn / FastAPI cache
+*.pid
+*.sqlite3
+*.db
+
+# 9️⃣  Test artifacts
+.coverage
+pytest_cache/
+
+# 10️⃣  Temporary or local config files
+*.local
